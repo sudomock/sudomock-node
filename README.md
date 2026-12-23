@@ -727,8 +727,8 @@ Subscriptions from $0.002 per render. Without one, from $0.05 per render, the sa
 standalone mockup APIs charge on a paid plan. The first payment into the balance is
 at least $5. 2D Mockups and video are priced by what
 they cost to produce, not at the flat render rate. A new
-account gets 500 credits once and no card is required to spend them, but until a
-card is verified its renders are capped at 1,024 px, it can keep 5
+account gets 500 credits once and no card is required to spend them, but until it
+is funded its renders are capped at 1,024 px, it can keep 5
 PSD templates, and one render runs at a time. Funding the $5 minimum lifts every one
 of those: the width cap comes off, the stored-template limit goes
 to 500, and renders run 25 at a time alongside 10 concurrent uploads. There is no
